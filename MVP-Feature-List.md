@@ -15,6 +15,7 @@
 # 3. Commenting on Stories
 * Logged in users can post comments on stories.
 * Logged in users can edit and delete their own comments.
+* Users will be prompted to log in to comment, if not logged in already.
 * All users can view comments on stories.
 
 # 4. Follows/Feed
