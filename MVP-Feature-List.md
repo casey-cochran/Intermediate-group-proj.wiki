@@ -20,10 +20,12 @@
 * All users can view comments on stories.
 
 # 4. Follows/Feed
-* Users will be prompted to log in follow another user, if not logged in already.
+* Logged in users can follow another user or topic.
+* Users will be prompted to log in to follow another user or topic, if not logged in already.
+* Logged in user feed will be based on their follows.
+* Feed will be updated and listed reverse chronologically.
 
-
-# 5. Likes
-* Users will be prompted to log in to like a story, if not logged in already.
-* Logged in users can like(clap) stories and comments.
-* All users can see how many users have liked a story or comment.
+# 5. Likes (shaka)
+* Users will be prompted to log in to like (shaka) a story, if not logged in already.
+* Logged in users can like (shaka) stories and comments.
+* All users can see how many users have liked (shaka'd) a story or comment.
