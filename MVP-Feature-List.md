@@ -10,6 +10,7 @@
 # 2. Stories
 * Logged in users can post stories to share their hobbies.
 * Logged in users can edit and delete their own stories in order to update posts and remove unwanted posts.
+* Users will be prompted to log in to create a story, if not logged in already.
 * All users can view a sampling of the most recent stories in order to see a group of recent posts (feed page).
 
 # 3. Commenting on Stories
@@ -19,6 +20,7 @@
 * All users can view comments on stories.
 
 # 4. Follows/Feed
-* 
+* Users will be prompted to log in follow another user, if not logged in already.
 
 # 5. Likes
+* Users will be prompted to log in to like a story, if not logged in already.
