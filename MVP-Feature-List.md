@@ -1,0 +1,14 @@
+# Feature List
+
+# 1. New account creation, Login, and Guest/Demo Login
+
+# 2. Stories
+* Logged in users can post stories.
+* Logged in users can edit and delete their own stories.
+* All users can view a sampling of the most recent stories.
+
+# 3. Commenting on Stories
+
+# 4. Follows/Feed
+
+# 5. Likes
