@@ -29,3 +29,8 @@
 * Users will be prompted to log in to like (shaka) a story, if not logged in already.
 * Logged in users can like (shaka) stories and comments.
 * All users can see how many users have liked (shaka'd) a story or comment.
+
+## 6. Optional Bonus Features (Bookmarks/Lists)
+* Logged in users can create new lists.
+* Logged in users can add stories to their lists.
+* Logged in users can remove stories from the lists or remove entire lists.
