@@ -22,5 +22,8 @@
 # 4. Follows/Feed
 * Users will be prompted to log in follow another user, if not logged in already.
 
+
 # 5. Likes
 * Users will be prompted to log in to like a story, if not logged in already.
+* Logged in users can like(clap) stories and comments.
+* All users can see how many users have liked a story or comment.
