@@ -1,6 +1,7 @@
 # Feature List
 
 # 1. New account creation, Login, and Guest/Demo Login
+* User can sign up, login, logout.
 
 # 2. Stories
 * Logged in users can post stories to share their hobbies.
