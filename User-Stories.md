@@ -4,10 +4,10 @@
 
 ## Sign Up
 * As an unauthorized/unregistered user, I want to be able to sign up for the website via a form… 
-* * so that I can seamlessly access the functionality on the website.
+ * so that I can seamlessly access the functionality on the website.
 
 * As a registering user I would like to be able to enter my email, username, password on the form…
-** so that I can complete my registration.
+ * so that I can complete my registration.
 
     * As a valid registering user I would like the website to log me in automatically after successful registration…
         * so that I can immediately begin interacting with the website.
