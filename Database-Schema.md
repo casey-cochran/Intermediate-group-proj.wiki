@@ -43,7 +43,7 @@
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
 | userId | int| not null, foreign key |
-| hobbyPostId | int | foreign key |
+| hobbyPostId | int | not null, foreign key |
 | commentId | int |  foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
