@@ -119,7 +119,7 @@ _**Acceptance Criteria**_
 ### View a specific HobbyPost
 
 * As a logged in or logged out user, I want to view a specific HobbyPosts that I click on…
-   * So that I can see learn more about the authors hobby
+   * So that I can learn more about the authors hobby
 
 _**Acceptance Criteria**_
 
@@ -132,7 +132,7 @@ _**Acceptance Criteria**_
 - [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
 
 * As a logged in, I want to view my HobbyPosts that I click on…
-   * So that I can see make changes to share to the world
+   * So that I can make changes to share to the world
 
 _**Acceptance Criteria**_
 
