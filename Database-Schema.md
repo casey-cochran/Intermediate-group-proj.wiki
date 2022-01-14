@@ -28,13 +28,30 @@
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
 | content | string | not null |
-| hobbyPostId | string | not null |
+| hobbyPostId | int | not null, foreign key |
 | userId | int| not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * userId references **users** table
 * hobbyPostId references **hobbyPosts** table
+
+
+## Shakas (likes)
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| userId | int| not null, foreign key |
+| hobbyPostId | int | foreign key |
+| commentId | int |  foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* userId references **users** table
+* hobbyPostId references **hobbyPosts** table
+* commentId references **comments** table
+
 
 ## Followers
 
