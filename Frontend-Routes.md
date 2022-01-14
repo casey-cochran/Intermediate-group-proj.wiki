@@ -1,5 +1,14 @@
 # User-facing routes
 
+## Navigation bar
+
+A user navigation bar is displayed across all pages of the app which will allow logged in users to logout, go to home, and create a post. Logged out users will only see home, login, and sign up buttons.
+
+* GET /
+* GET /users/signup
+* GET /users/login
+* GET /hobbyPosts/new (this goes to share a hobby page)
+
 ## /
 
 This page displays twenty most recent hobbyPost Titles along with posted date and hobbyist name, as well as a navigation bar with login/signup or logout buttons.
