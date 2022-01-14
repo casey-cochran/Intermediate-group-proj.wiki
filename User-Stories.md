@@ -157,6 +157,21 @@ _**Acceptance Criteria**_
 _**Acceptance Criteria**_
 
 - [ ] There should be a button on every post that says “Far out” with a Shaka emoji on it
-- [ ] There should be a count of how many people Shaka’d this post
+- [ ] There should be a count of how many people Shaka’d this post below the button
 - [ ] The button should change color when clicked
-- [ ] When clicked, the Shaka count should increase.
+- [ ] When the button is clicked, the Shaka count should increase
+
+## Comments
+
+### Comments on HobbyPosts
+
+* As a registered/authorized user I want to be able to view and create comments for a specific post..
+   * so that I can see what other hobbyist have shared and express my feelings about a hobby
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a button at the bottom of a post to click to begin my comment
+- [ ] List of previous comments are shown when an authorized user clicks on comment button
+- [ ] The comment box opens at the bottom without the site having to refresh
+- [ ] There is a button to submit my new comment and upon submission I see the comment load without refreshing
+- [ ] When viewing comments there is a drop menu (3 dots) which show the edit or delete comment
