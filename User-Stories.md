@@ -70,20 +70,20 @@ _**Acceptance Criteria**_
 
 ## HOBBY-POSTS
 
-Create a HobbyPost
-    * As a logged in user, I want to create new HobbyPosts…
-        * So that I can share my hobbies with the world
+### Create a HobbyPost
+* As a logged in user, I want to create new HobbyPosts…
+   * So that I can share my hobbies with the world
 
-	Acceptance Criteria
+_**Acceptance Criteria**_
 
-        - [ ] “Write a hobbyPost” clickable link should be under the user drop down
-            - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
-        - [ ] There should be a green “spread it around” button
-        - [ ] It should say “Draft in <users name>” on the top
-        - [ ] It should have a home button/logo
-        - [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
-        - [ ] It should have a field for the title (should say title)
-        - [ ] It should have a field for the content (should say “Share your hobby…”)
-        - [ ] It should redirect to the newly created hobby post
+- [ ] “Write a hobbyPost” clickable link should be under the user drop down
+    - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
+- [ ] There should be a green “spread it around” button
+- [ ] It should say “Draft in <users name>” on the top
+- [ ] It should have a home button/logo
+- [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
+- [ ] It should have a field for the title (should say title)
+- [ ] It should have a field for the content (should say “Share your hobby…”)
+- [ ] It should redirect to the newly created hobby post
 
 
