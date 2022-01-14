@@ -19,7 +19,6 @@
    *  so that I can try again without reentering valid data
 
 
-
 _**Acceptance Criteria**_
 
 - [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
@@ -27,3 +26,22 @@ _**Acceptance Criteria**_
 - [ ] There should be a sign up button
 - [ ] There should be a “Log In As Demo User” button
 - [ ] Have “Already a member? “Link to login”
+
+
+## Log In
+* As a registered/unauthorized user, I would like to enter my email and password on the login form
+   * So that I can proceed to login
+
+* As a registered/unauthorized user, I would like the website to log me in if I successfully complete the form and click login button
+   * So that I can seamlessly access the website’s functionality.
+
+* As a registered/unauthorized user, if I have invalid entries, I would like the website to inform me that there are invalid entries without specificity…
+   * So that I can re-enter my valid log-in data while my personal information is being protected
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
+- [ ] They should be form boxes with names( ex: username, password)
+- [ ] There should be a log in button
+- [ ] There should be a “Log In As Demo User” button
+- [ ] Have “Not a member?” “Link to sign up”
