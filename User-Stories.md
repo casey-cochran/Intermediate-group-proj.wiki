@@ -86,4 +86,18 @@ _**Acceptance Criteria**_
 - [ ] It should have a field for the content (should say “Share your hobby…”)
 - [ ] It should redirect to the newly created hobby post
 
+### Edit my created HobbyPosts
+* As a logged in, I want to edit my HobbyPosts that I click on…
+   * So that I can see make changes to share to the world
 
+_**Acceptance Criteria**_
+
+- [ ] “Write a hobbyPost” clickable link should be under the user drop down
+   - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
+- [ ] It should have a home button/logo
+- [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
+- [ ] It should display the title of the hobby in bold
+- [ ] It should display the content of the hobby
+- [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
+- [ ] There should be a edit button
+- [ ] If I click on the edit button, I should be redirected to the edit page with the original content
