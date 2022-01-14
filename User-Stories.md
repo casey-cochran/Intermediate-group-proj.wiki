@@ -45,3 +45,15 @@ _**Acceptance Criteria**_
 - [ ] There should be a log in button
 - [ ] There should be a “Log In As Demo User” button
 - [ ] Have “Not a member?” “Link to sign up”
+
+
+##Demo User
+
+*  As an unregistered and unauthorized user, I would like to access the website as a normal user when I click on the button..
+   * So that I can visit the site as a guest without commitment
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
+- [ ] There should be a “Log In As Demo User” button on the sign up and log in page
+- [ ] Have “Not a member?” “Link to sign up”
