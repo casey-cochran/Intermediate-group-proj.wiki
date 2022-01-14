@@ -20,8 +20,8 @@
 
 Acceptance Criteria
 
-        - [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
-        - [ ] They should be form boxes with names( ex: first name, last name)
-        - [ ] There should be a sign up button
-        - [ ] There should be a “Log In As Demo User” button
-        - [ ] Have “Already a member? “Link to login”
+- [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
+- [ ] They should be form boxes with names( ex: first name, last name)
+- [ ] There should be a sign up button
+- [ ] There should be a “Log In As Demo User” button
+- [ ] Have “Already a member? “Link to login”
