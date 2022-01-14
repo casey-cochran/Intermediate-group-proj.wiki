@@ -115,3 +115,33 @@ _**Acceptance Criteria**_
 - [ ] Should show all hobbyPosts and the date they were posted
 - [ ] All HobbyPosts should have the authors name
 - [ ] Should show all hobbyPost titles where I can click on them
+
+### View a specific HobbyPost
+
+* As a logged in or logged out user, I want to view a specific HobbyPosts that I click on…
+   * So that I can see learn more about the authors hobby
+
+_**Acceptance Criteria**_
+
+- [ ] “Write a hobbyPost” clickable link should be under the user drop down
+   - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
+- [ ] It should have a home button/logo
+- [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
+- [ ] It should display the title of the hobby in bold
+- [ ] It should display the content of the hobby
+- [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
+
+* As a logged in, I want to view my HobbyPosts that I click on…
+   * So that I can see make changes to share to the world
+
+_**Acceptance Criteria**_
+
+- [ ] “Write a hobbyPost” clickable link should be under the user drop down
+   - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
+- [ ] It should have a home button/logo
+- [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
+- [ ] It should display the title of the hobby in bold
+- [ ] It should display the content of the hobby
+- [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
+- [ ] There should be an edit button to edit the post
+- [ ] There should be a delete button to delete the post
