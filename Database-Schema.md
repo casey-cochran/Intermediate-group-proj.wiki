@@ -1,8 +1,9 @@
-users
-column name	data type	details
-id	integer	not null, primary key
-username	string	not null,
-email	string	not null, indexed, unique
-created_at	datetime	not null
-updated-at	datetime	not null
-index on email, unique: true
+Users
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| fullName | string | not null |
+| email | string | not null, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
