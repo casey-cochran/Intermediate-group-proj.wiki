@@ -145,3 +145,18 @@ _**Acceptance Criteria**_
 - [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
 - [ ] There should be an edit button to edit the post
 - [ ] There should be a delete button to delete the post
+
+
+## Likes (Shaka)
+
+### Shaka Stories
+
+* As a registered/authorized user, I’d like to be able to like (Shaka) hobby-posts, 
+   * in order to express my positive feelings about the post.
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a button on every post that says “Far out” with a Shaka emoji on it
+- [ ] There should be a count of how many people Shaka’d this post
+- [ ] The button should change color when clicked
+- [ ] When clicked, the Shaka count should increase.
