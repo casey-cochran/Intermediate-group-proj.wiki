@@ -44,14 +44,11 @@
 | id | int | not null, primary key |
 | userId | int| not null, foreign key |
 | hobbyPostId | int | not null, foreign key |
-| commentId | int |  foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * userId references **users** table
 * hobbyPostId references **hobbyPosts** table
-* commentId references **comments** table
-
 
 ## Followers
 
