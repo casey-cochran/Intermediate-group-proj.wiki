@@ -5,6 +5,7 @@
 | id | int | not null, primary key |
 | fullName | string | not null |
 | email | string | not null, unique |
+| hashedPass | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -15,8 +16,32 @@
 | id | int | not null, primary key |
 | title | string | not null |
 | content | string | not null |
-| user_id | int| not null, foreign key |
+| userId | int| not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* userId references users table
+* userId references **users** table
+
+## Comments
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| id | int | not null, primary key |
+| content | string | not null |
+| hobbyPostId | string | not null |
+| userId | int| not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* userId references **users** table
+* hobbyPostId references **hobbyPosts** table
+
+## Followers
+
+| column name | data type | details |
+| ----------- | ----------- | ----------- |
+| followerId | int | not null |
+| followedId | int | not null |
+
+* followerId references **users** table
+* followedId references **users** table
