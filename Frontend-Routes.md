@@ -56,3 +56,11 @@ This page display a blank template to add title and content to a hobby post. Onl
 * GET /hobbyPost/new
 * POST /hobbyPosts
 * GET /
+
+## /hobbyPosts/:id/edit
+
+This page will allow logged in and authorized users to edit a specific hobby post that they have already created. On this page, users can click the "spread it around" button to update their hobby post. There will be a navigation bar with link to home, and logout.
+
+* GET /hobbyPost/:id/edit
+* POST /hobbyPosts
+* GET /
