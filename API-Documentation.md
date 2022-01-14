@@ -16,5 +16,5 @@
 ## Followers
 * A logged in user can follow or unfollow the hobbyist with visible confirmation without the page refreshing. 
 
-  * POST /api/:userId/followers
-  * DELETE /api/:userId/followers
+  * POST /api/:followedId/followers
+  * DELETE /api/:followedId/followers
