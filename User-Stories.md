@@ -2,7 +2,7 @@
 
 ## USERS
 
-### Sign Up
+### **Sign Up**
 * As an unauthorized/unregistered user, I want to be able to sign up for the website via a form… 
    * so that I can seamlessly access the functionality on the website.
 
@@ -28,7 +28,7 @@ _**Acceptance Criteria**_
 - [ ] Have “Already a member? “Link to login”
 
 
-### Log In
+### **Log In**
 * As a registered/unauthorized user, I would like to enter my email and password on the login form
    * So that I can proceed to login
 
@@ -47,7 +47,7 @@ _**Acceptance Criteria**_
 - [ ] Have “Not a member?” “Link to sign up”
 
 
-### Demo User
+### **Demo User**
 
 *  As an unregistered and unauthorized user, I would like to access the website as a normal user when I click on the button..
    * So that I can visit the site as a guest without commitment
@@ -58,7 +58,7 @@ _**Acceptance Criteria**_
 - [ ] There should be a “Log In As Demo User” button on the sign up and log in page
 - [ ] Have “Not a member?” “Link to sign up”
 
-### Log Out
+### **Log Out**
 * As a logged in user, I would like to log out of the website using a log out button..
    * So that I can exit the page which will not allow anyone to access my account on my browser.
 
