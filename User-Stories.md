@@ -57,3 +57,14 @@ _**Acceptance Criteria**_
 - [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
 - [ ] There should be a “Log In As Demo User” button on the sign up and log in page
 - [ ] Have “Not a member?” “Link to sign up”
+
+## Log Out
+* As a logged in user, I would like to log out of the website using a log out button..
+   * So that I can exit the page which will not allow anyone to access my account on my browser.
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a navigation bar with links to Home
+- [ ] There should be a log out button
+- [ ] It should redirect to the intermediate home page as an unauthorized user
+
