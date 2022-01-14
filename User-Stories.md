@@ -101,3 +101,17 @@ _**Acceptance Criteria**_
 - [ ] Below the title, there should be the authors name along with the date the hobby was posted and a follow button.
 - [ ] There should be a edit button
 - [ ] If I click on the edit button, I should be redirected to the edit page with the original content
+
+### Preview all HobbyPost
+* As a logged in or logged out user, I want to preview all HobbyPosts…
+   * So that I can see what other peoples hobbies are
+
+_**Acceptance Criteria**_
+
+- [ ] “Write a hobbyPost” clickable link should be under the user drop down
+   - [ ] I should be in the /new-hobbyPost page when I click on “write a hobbyPost”
+- [ ] It should have a home button/logo
+- [ ] It should have user icon with a clickable drop down that shows my name, and a sign out option
+- [ ] Should show all hobbyPosts and the date they were posted
+- [ ] All HobbyPosts should have the authors name
+- [ ] Should show all hobbyPost titles where I can click on them
