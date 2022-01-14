@@ -6,6 +6,7 @@ This page displays twenty most recent hobbyPost Titles along with posted date an
 
 * GET /
 
+
 ## /login
 
 This page displays a login form with email and password.
@@ -20,12 +21,29 @@ This page displays a sign up form with full name, email, and password.
 * GET /signup
 * POST /signup
 
-## /hobbyPost/:id
+
+## /feed
+
+This page displays twenty most recent hobbyPost Titles along with posted date and hobbyist name that the user follows, as well as a navigation bar with login/signup or logout buttons.
+
+* GET /feed
+
+
+## /hobbyPosts/:id
 
 This page displays a hobby post. Each hobbyPost has an edit and delete button if it belongs to the currently logged in user. Logged in users can shaka the hobbyPost on this page. Logged in users can also follow the hobbyist displayed on the page.
 
-* GET /hobbyPost/:id
-* POST /hobbyPost/:id/shakas
-* DELETE /hobbyPost/:id/shakas
-* POST /hobbyPost/:id/follow
-* DELETE /hobbyPost/:id/follow
+* GET /hobbyPosts/:id
+* POST /hobbyPosts/:id/shakas
+* DELETE /hobbyPosts/:id/shakas
+* POST /user/:id/followers
+* DELETE /user/:id/followers
+
+
+## /hobbyPosts/new
+
+This page display a blank template to add title and content to a hobby post. Only logged in users are able to get to this page. On this page, users can click the "spread it around" button to share their hobby post. There will be a navigation bar with link to home, and logout.
+
+* GET /hobbyPost/new
+* POST /hobbyPosts
+* GET /
