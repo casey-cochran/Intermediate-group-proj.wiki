@@ -18,7 +18,7 @@
 * As a registering user, I would like the form to repopulate my valid entries..
    *  so that I can try again without reentering valid data
 
-Acceptance Criteria
+    **Acceptance Criteria**
 
 - [ ] There should be a navigation bar with links to Home, Sign Up, Sign In
 - [ ] They should be form boxes with names( ex: first name, last name)
