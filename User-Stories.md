@@ -175,3 +175,30 @@ _**Acceptance Criteria**_
 - [ ] The comment box opens at the bottom without the site having to refresh
 - [ ] There is a button to submit my new comment and upon submission I see the comment load without refreshing
 - [ ] When viewing comments there is a drop menu (3 dots) which show the edit or delete comment
+
+## Follows
+
+### Following Users
+
+* As an unauthorized user I would like to view general feed...
+   * So that I can view other’s posts from the homepage
+
+* As an unauthorized user, I would like to be prompted to sign-up/log-in when attempting to follow an author
+   * So that I can know I must be logged-in to access these features
+
+* As a logged-in user I would like to be able to follow other users
+   * So that their posts will populate my feed
+
+* As a logged-in user I would like to be able to unfollow other users
+   * So that their posts will no longer populate my feed
+
+* As a logged-in user I would like to have a personal feed page
+   * So I can view my all of the posts of my followers in one place
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a “Home Feed” page with a general feed
+- [ ] There should be a “My Feed” page with a personalized feed
+- [ ] There should be a “Follow User” button beside each post
+- [ ] There should be pop-up prompt to sign-up/log-in for unauthorized users 
+- [ ] The follow button should be replaced with an “Unfollow” button after clicked
