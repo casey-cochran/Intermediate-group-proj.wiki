@@ -47,7 +47,7 @@ _**Acceptance Criteria**_
 - [ ] Have “Not a member?” “Link to sign up”
 
 
-##Demo User
+## Demo User
 
 *  As an unregistered and unauthorized user, I would like to access the website as a normal user when I click on the button..
    * So that I can visit the site as a guest without commitment
