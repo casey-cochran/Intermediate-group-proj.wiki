@@ -45,3 +45,6 @@
 
 * followerId references **users** table
 * followedId references **users** table
+
+
+![](https://imgur.com/a/IcIhzZZ)
