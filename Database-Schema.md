@@ -3,7 +3,8 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| fullName | string | not null |
+| firstName | string | not null |
+| lastName | string | not null |
 | email | string | not null, unique |
 | hashedPass | string | not null |
 | created_at | datetime | not null |
