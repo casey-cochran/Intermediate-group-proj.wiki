@@ -55,7 +55,7 @@
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
-| userId | int| not null, foreign key |
+| id | int | not null, primary key |
 | followerId | int | not null, foreign key |
 | leaderId | int | not null, foreign key |
 | created_at | datetime | not null |
