@@ -16,7 +16,7 @@
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
 | title | string | not null |
-| content | string | not null |
+| content | text | not null |
 | userId | int| not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -28,7 +28,7 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
-| content | string | not null |
+| content | text | not null |
 | hobbyPostId | int | not null, foreign key |
 | userId | int| not null, foreign key |
 | created_at | datetime | not null |
