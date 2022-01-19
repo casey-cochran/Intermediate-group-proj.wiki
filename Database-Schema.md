@@ -55,8 +55,11 @@
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
+| userId | int| not null, foreign key |
 | followerId | int | not null, foreign key |
-| followedId | int | not null, foreign key |
+| leaderId | int | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 * followerId references **users** table
 * followedId references **users** table
