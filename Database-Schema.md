@@ -57,7 +57,7 @@
 | ----------- | ----------- | ----------- |
 | id | int | not null, primary key |
 | followerId | int | not null, foreign key |
-| leaderId | int | not null, foreign key |
+| followedId | int | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
