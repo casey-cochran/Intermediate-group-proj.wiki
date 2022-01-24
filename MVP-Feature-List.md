@@ -26,7 +26,6 @@
 * Feed will be updated and listed reverse chronologically.
 
 ## 5. Likes (shaka)
-* Users will be prompted to log in to like (shaka) a story, if not logged in already.
 * Logged in users can like (shaka) stories and comments.
 * All users can see how many users have liked (shaka'd) a story or comment.
 
